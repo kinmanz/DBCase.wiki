@@ -1,6 +1,6 @@
 Docker Access Details:
 
-1. download all files: [HERE](https://deliveringtechnology.atlassian.net/wiki/spaces/DT/pages/3539077/Updated+files)
+1. download all files [HERE](https://deliveringtechnology.atlassian.net/wiki/spaces/DT/pages/3539077/Updated+files) (click on Down All Files)
 2. open downloaded .zip file, go into folder, select everything, press extract, click on '...', go to computer->C drive-> docker-image-files, press ok
 3. open cmd prompt and do the following:
 4. `cd \docker-image-files`
