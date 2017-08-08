@@ -7,4 +7,4 @@ JOIN counterparty c ON deal.deal_counterparty_id = c.counterparty_id
 JOIN instrument i ON deal.deal_instrument_id = i.instrument_id
 ```
 
-Find new requirements and + instrument + counterpatry
+Find new requirements and + instrument + counterpatry + token
