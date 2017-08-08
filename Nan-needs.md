@@ -10,3 +10,5 @@ JOIN instrument i ON deal.deal_instrument_id = i.instrument_id
 Find new requirements and + instrument + counterpatry + token
 
 Plan in project wiki
+
+Dashreil has to work with nginx for assurance
