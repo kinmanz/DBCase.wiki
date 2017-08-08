@@ -48,6 +48,7 @@ That call can make even unauthorized user.
 
 #### GET /api/get/deal
 
++ /api/get/deal - get all deals
 + /api/get/deal?id=... where id is <b>deal_id</b> from DataBase
 + /api/get/deal?page_id=... you will get all deals from page with number <b>page_id</b> (there are 1000 deals on each page)
 + /api/get/deal?page_id=...&page_size=... the same as above, but you can define the number of deals on each page
@@ -88,3 +89,18 @@ Server response example (for call: http://localhost:8080/api/get/deal?page_id=10
 ```
 If page doesn't exist you will get empty JSON list == []
 *****************
+
+#### GET /api/get/instrument
+
++ /api/get/instrument - get all deals
++ /api/get/instrument?id=... where id is <b>instrument_id</b> from DataBase
+
+
+Server response example (for call: http://localhost:8080/api/get/instrument): 
+
+```
+[{"instrument_id":1001,"instrument_name":"Astronomica"},{"instrument_id":1002,"instrument_name":"Borealis"},{"instrument_id":1003,"instrument_name":"Celestial"},{"instrument_id":1004,"instrument_name":"Deuteronic"},{"instrument_id":1005,"instrument_name":"Eclipse"},{"instrument_id":1006,"instrument_name":"Floral"},{"instrument_id":1007,"instrument_name":"Galactia"},{"instrument_id":1008,"instrument_name":"Heliosphere"},{"instrument_id":1009,"instrument_name":"Interstella"},{"instrument_id":1010,"instrument_name":"Jupiter"},{"instrument_id":1011,"instrument_name":"Koronis"},{"instrument_id":1012,"instrument_name":"Lunatic"}]
+```
+If page doesn't exist you will get empty JSON list == []
+*****************
+
