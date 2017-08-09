@@ -8,5 +8,4 @@ Plan in project wiki
 Dashreil has to work with nginx for assurance
 
 + new requirements
-+ log out
 + PREPARED STATEMENT SQL injection
